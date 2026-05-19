@@ -1,0 +1,116 @@
+
+/* ================= WHY SECTION ================= */
+.why {
+  padding: 80px 0;
+  background: #f7f7f7;
+}
+
+.why .container {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* ================= LEFT ================= */
+.why .left {
+  flex: 1;
+}
+
+.why .left h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #2c2c2c;
+}
+
+.why .left p {
+  color: #777;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* ================= ACCORDION ================= */
+.why .item {
+  margin-bottom: 15px;
+}
+
+.why .header1 {
+  background: #e5e5e5;
+  padding: 15px 20px;
+  border-radius: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* ACTIVE HEADER */
+.why .item.active .header1 {
+  background: #5b6d4c;
+  color: #fff;
+}
+
+/* ICON */
+.why .icon {
+  width: 30px;
+  height: 30px;
+  background: #fff;
+  color: #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* ================= CONTENT ================= */
+.why .content {
+  background: #eee;
+  margin-top: 10px;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  animation: fadeIn 0.3s ease;
+}
+
+.why .content p {
+  flex: 1;
+  margin: 0;
+}
+
+.why .content img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ================= RIGHT ================= */
+.why .right {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.why .right img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

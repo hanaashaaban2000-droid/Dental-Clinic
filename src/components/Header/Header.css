@@ -1,0 +1,127 @@
+/* ===== COLORS ===== */
+/* :root {
+  --main-blue: #2A7DE1;
+  --dark-blue: #1E5BB8;
+  --light-blue: #EAF3FF;
+  --accent: #00BFA6;
+  --text-dark: #333;
+} */
+.navbar-custom {
+  background: #5f7454;
+  padding: 15px 0;
+  border-radius: 20px;
+  margin: 20px;
+}
+
+/* layout */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* right */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.logo-box img {
+  width: 40px;
+}
+
+/* links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+}
+
+.nav-links a {
+  color: #eee;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  color: #fff;
+  border-bottom: 2px solid #fff;
+}
+
+/* left */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* language */
+.lang-switch {
+  background: rgba(255,255,255,0.2);
+  padding: 5px;
+  border-radius: 20px;
+  width: 120px;
+  display: flex;
+   justify-content: center;
+  
+
+}
+
+.lang-switch .btn11,.btn12 {
+  
+  border: 1px solid gray;
+  background: transparent;
+  color: #fff;
+  padding: 2px 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  width: 40px;
+
+}
+.lang-switch .btn11{
+  margin-left: 5px;
+}
+.lang-switch .btn11{
+  margin-right: 5px;
+}
+.lang-switch .btn11:focus{
+  background-color: white;
+  color: black;
+}
+.lang-switch .btn12:focus{
+  background-color: white;
+  color: black;
+}
+/* contact */
+.contact-btn {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* book */
+.book-btn {
+  background: #fff;
+  color: #5f7454;
+  padding: 8px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.book-btn:hover {
+  background: #eee;
+}

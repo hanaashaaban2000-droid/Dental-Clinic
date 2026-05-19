@@ -1,0 +1,63 @@
+.before-section {
+  width: 90%;
+  margin: auto;
+  background: #f8f9fa;
+ 
+}
+
+/* الكارد */
+.case-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  /* margin-right: 20px; */
+}
+
+.case-card:hover {
+  transform: translateY(-5px);
+}
+.card-bef{
+  margin: auto;
+  width: 100%;
+}
+/* الصورة */
+.image-wrapper {
+  overflow: hidden;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* زووم خفيف */
+.case-card:hover img {
+  transform: scale(1.05);
+}
+
+/* الوصف */
+.case-desc {
+  padding: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* تحسين الهيدر */
+.section-header .mini-title {
+  color: #888;
+  font-size: 14px;
+}
+
+.section-header .main-title {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.section-header .desc {
+  color: #666;
+}
+
